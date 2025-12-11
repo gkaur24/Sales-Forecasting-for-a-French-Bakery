@@ -1,1 +1,3 @@
 # Sales-Forecasting-for-a-French-Bakery
+
+dataset: https://www.kaggle.com/datasets/matthieugimbert/french-bakery-daily-sales/data
